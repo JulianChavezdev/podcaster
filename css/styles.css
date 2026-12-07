@@ -233,3 +233,101 @@ a:active {
   color: var(--color-ink-soft);
   font-size: 0.85rem;
 }
+
+.layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.sidebar {
+  flex: 0 0 280px;
+  padding: 20px;
+  border: var(--border);
+  box-shadow: var(--shadow);
+}
+
+.sidebar__image-link {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.sidebar__image {
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 16px;
+  border: var(--border);
+}
+
+.sidebar__block {
+  padding: 16px 0;
+  border-top: 1px solid var(--color-ink);
+}
+
+.sidebar__title {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.sidebar__author {
+  margin: 0;
+  color: var(--color-ink-soft);
+  font-style: italic;
+}
+
+.sidebar__title a,
+.sidebar__author a {
+  text-decoration: none;
+}
+
+.sidebar__subtitle {
+  margin: 0 0 4px;
+  font-size: 1rem;
+}
+
+.sidebar__text {
+  margin: 0;
+  color: var(--color-ink-soft);
+  font-size: 0.85rem;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 24px;
+}
+
+.panel {
+  padding: 16px 20px;
+  border: var(--border);
+  box-shadow: var(--shadow);
+}
+
+.panel__title {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 12px 10px;
+  border-bottom: 1px dashed var(--color-ink);
+  text-align: left;
+}
+
+.table th {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  font-weight: 600;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: var(--color-paper-dark);
+}
