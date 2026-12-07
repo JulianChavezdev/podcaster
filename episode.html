@@ -16,7 +16,33 @@
     <span class="header__loader" aria-hidden="true"></span>
   </header>
 
-  <main class="main">
+  <main class="main layout">
+    <aside class="sidebar">
+      <a class="sidebar__image-link" href="podcast.html">
+        <img class="sidebar__image" src="https://res.cloudinary.com/det6jfwzx/image/upload/c_fill,w_400,h_400/podcaster/photo-01.jpg" alt="Cover of the Zero Day Stories podcast" width="200" height="200">
+      </a>
+      <div class="sidebar__block">
+        <h2 class="sidebar__title"><a href="podcast.html">Zero Day Stories</a></h2>
+        <p class="sidebar__author"><a href="podcast.html">by Julian Chávez</a></p>
+      </div>
+      <div class="sidebar__block">
+        <h3 class="sidebar__subtitle">Description:</h3>
+        <p class="sidebar__text">Real stories about hackers, data breaches and the people who defend us online. Every week we explain a cyberattack in simple words.</p>
+      </div>
+    </aside>
+
+    <section class="content">
+      <article class="panel episode">
+        <h2 class="episode__title">The Router That Never Slept</h2>
+        <div class="episode__description">
+          <p>A small company noticed that its internet was slow every night at 3 a.m. Nobody was working, but the router was sending gigabytes of data. In this episode we follow the investigation step by step.</p>
+          <p>We talk about <strong>default passwords</strong>, outdated firmware and why your home router is also a target. If you want to check your own devices, read the <a href="https://www.incibe.es/ciudadania" target="_blank" rel="noopener">INCIBE guides for citizens</a>.</p>
+        </div>
+        <audio class="episode__audio" controls src="https://res.cloudinary.com/det6jfwzx/video/upload/podcaster/episode-audio.mp3">
+          Your browser does not support the audio element.
+        </audio>
+      </article>
+    </section>
   </main>
 </body>
 </html>

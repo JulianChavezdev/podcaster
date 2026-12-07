@@ -331,3 +331,22 @@ a:active {
 .table tbody tr:nth-child(even) {
   background-color: var(--color-paper-dark);
 }
+
+.episode {
+  padding: 24px;
+}
+
+.episode__title {
+  margin: 0 0 16px;
+  font-size: 1.8rem;
+}
+
+.episode__description {
+  padding-bottom: 16px;
+  border-bottom: 1px dashed var(--color-ink);
+}
+
+.episode__audio {
+  width: 100%;
+  margin-top: 20px;
+}
